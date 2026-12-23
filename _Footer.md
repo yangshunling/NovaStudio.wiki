@@ -1,0 +1,1 @@
+[Nova Studio](https://github.com/yangshunling/NovaStudio) · [下载最新版本](https://github.com/yangshunling/NovaStudio/releases) · [反馈问题](https://github.com/yangshunling/NovaStudio/issues) · [MIT License](https://github.com/yangshunling/NovaStudio/blob/master/LICENSE)
